@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "droit-francais": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/jbesan/droit-francais-eurlex-mcp",
+        "droit-francais-mcp"
+      ]
+    }
+  }
+}

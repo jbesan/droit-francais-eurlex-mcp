@@ -1,0 +1,38 @@
+{
+  "name": "droit-francais-eurlex",
+  "version": "1.3.0",
+  "description": "Serveur MCP pour interroger en direct les API publiques officielles du droit français (Légifrance, Judilibre) et européen (EUR-Lex / CELLAR sans clé).",
+  "author": {
+    "name": "jbesan",
+    "url": "https://github.com/jbesan"
+  },
+  "homepage": "https://github.com/jbesan/droit-francais-eurlex-mcp",
+  "repository": "https://github.com/jbesan/droit-francais-eurlex-mcp",
+  "license": "MIT",
+  "keywords": [
+    "droit-francais",
+    "legifrance",
+    "judilibre",
+    "eur-lex",
+    "cellar",
+    "juridique",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Droit Français & EUR-Lex",
+    "shortDescription": "Accès direct à Légifrance, Judilibre et EUR-Lex",
+    "longDescription": "Interroge en direct les textes consolidés et conventions collectives (Légifrance), la jurisprudence judiciaire (Judilibre) et les actes de l'Union européenne / arrêts CJUE (EUR-Lex).",
+    "developerName": "jbesan",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://github.com/jbesan/droit-francais-eurlex-mcp",
+    "defaultPrompt": [
+      "Vérifie l'article L. 1234-1 du Code du travail sur Légifrance",
+      "Recherche les directives européennes sur la lutte contre la violence à l'égard des femmes sur EUR-Lex"
+    ],
+    "brandColor": "#000091"
+  }
+}
